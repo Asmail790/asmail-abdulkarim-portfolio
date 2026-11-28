@@ -634,6 +634,30 @@ export const allSkills = {
       "Staying focused and productive under pressure in fast-paced environments.",
     includeInResume: true,
   },
+  Leadership: {
+    name: "Leadership",
+    description:
+      "Taking ownership, setting a direction, and helping a group move forward together.",
+    includeInResume: true,
+  },
+  "Planning & Organization": {
+    name: "Planning & Organization",
+    description:
+      "Planning work from start to finish, keeping track of details, and delivering on time.",
+    includeInResume: true,
+  },
+  "Attention to Detail": {
+    name: "Attention to Detail",
+    description:
+      "Working carefully and methodically so small mistakes don't turn into bigger problems.",
+    includeInResume: true,
+  },
+  Adaptability: {
+    name: "Adaptability",
+    description:
+      "Learning quickly and staying calm when priorities, tools, or plans change.",
+    includeInResume: true,
+  },
   // Languages & mobile (from Asmail's projects)
   Kotlin: {
     name: "Kotlin",
@@ -684,7 +708,7 @@ export const allSkills = {
       "Fast, small JavaScript library that simplifies DOM manipulation and events.",
     includeInResume: true,
   },
-  "SvelteKit": {
+  SvelteKit: {
     name: "SvelteKit",
     description:
       "Application framework for building full-stack Svelte apps with SSR and routing.",
