@@ -1,0 +1,29 @@
+---
+title: "How This Blog Works"
+description: "A short tour of the setup behind these posts: MDX files in the repository, frontmatter for metadata, and static prerendering."
+date: "2026-11-29"
+tags: ["meta", "nextjs", "mdx"]
+---
+
+Every post on this site is a single Markdown file under `src/content/blog/`. There is no CMS, no database, and no extra service to keep alive — the same build that produces the portfolio also produces the blog.
+
+## Why files instead of a CMS
+
+A post is a diff. Writing in the repository means a correction is a one-line commit, the history of an argument is visible in `git log`, and publishing is the same step that ships code.
+
+- **Metadata lives in frontmatter** — `title`, `description`, `date`, and `tags` are parsed at build time.
+- **Routing is derived** — the file name `my-post.mdx` becomes `/blog/my-post`.
+- **Rendering is static** — each route is prerendered, so readers get HTML without waiting on JavaScript.
+
+## The pipeline
+
+1. Velite reads `src/content/blog/*.mdx` and validates frontmatter against a Zod schema.
+2. Each body is compiled into a standalone MDX function.
+3. `MdxContent` renders that function through the site's component map.
+4. The finished page is prerendered at build time.
+
+> Draft posts stay invisible: set `draft: true` in the frontmatter and the file is validated, then skipped.
+
+## Where to start
+
+Open [all posts](/blog) to see everything published so far.

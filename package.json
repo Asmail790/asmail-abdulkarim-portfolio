@@ -4,8 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "velite && next build",
     "start": "next start",
+    "content": "velite",
     "lint": "eslint",
     "check": "tsc --noEmit",
     "format": "prettier --write .",
@@ -23,6 +24,7 @@
   "devDependencies": {
     "@react-pdf/renderer": "^4.5.1",
     "@tailwindcss/postcss": "^4",
+    "@types/mdx": "^2.0.14",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -30,6 +32,7 @@
     "eslint-config-next": "16.3.0",
     "prettier": "^3.9.6",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "velite": "^0.4.0"
   }
 }
