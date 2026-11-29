@@ -8,7 +8,7 @@ const { profile } = allPortfolios["software-engineer"];
 
 export const metadata: Metadata = {
   title: `Blog | ${profile.firstName} ${profile.lastName}`,
-  description: "Write-ups on the problems I solve and the tools I build.",
+  description: "A place for the things I find interesting.",
   alternates: { canonical: "/blog" },
 };
 
@@ -21,10 +21,10 @@ export default function BlogIndexPage() {
       <div className="mt-12">
         <p className="font-mono text-sm font-medium text-accent">Blog</p>
         <h1 className="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-          Technical Writings
+          Writing
         </h1>
         <p className="mt-4 max-w-2xl text-body-foreground">
-          Write-ups on the problems I solve and the tools I build.
+          A place for the things I find interesting.
         </p>
       </div>
 
