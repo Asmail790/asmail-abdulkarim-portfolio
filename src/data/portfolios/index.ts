@@ -9,7 +9,7 @@ import { dataScientistPortfolio } from "@/data/portfolios/data-scientist";
 
 export const allPortfolios: Record<string, PortfolioData> = {
   main: softwareEngineerPortfolio,
-  "non-technical": nonTechnicalPortfolio,
+  "general": nonTechnicalPortfolio,
   "engineer": softwareEngineerPortfolio,
   fullstack: fullstackPortfolio,
   backend: backendPortfolio,
