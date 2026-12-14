@@ -162,6 +162,26 @@ export const testerQaPortfolio: PortfolioData = {
     {
       include: true,
       includeInResume: true,
+      role: "QA (Volunteer)",
+      company: "Jaywalk",
+      period: "September 2026 — Ongoing",
+      points: [
+        "Tested the mobile application through structured manual testing to identify functional and UI defects.",
+        "Built and maintained automated black-box mobile test suites using Appium and Midscene.js.",
+      ],
+      stack: [
+        allSkills["Software Testing"],
+        allSkills["Test Automation"],
+        allSkills["E2E"],
+      ],
+      summary: null,
+      liveUrl: null,
+      repoUrl: null,
+      proof: ["Manual mobile testing", "Appium + Midscene.js automation"],
+    },
+    {
+      include: true,
+      includeInResume: true,
       role: "Co-founder, @daiso-tech/core",
       company: "eridu-tech",
       period: "2024 — Ongoing",
@@ -231,7 +251,8 @@ export const testerQaPortfolio: PortfolioData = {
       liveUrl: null,
       repoUrl: null,
       proof: ["Vitest coverage", "CircleCI pipeline"],
-    },  ],
+    },
+  ],
   projects: [
     {
       include: true,
